@@ -44,7 +44,10 @@ http://www.scurrycomic.com/scurry-comic/2017/3/20/scurry-page-104
 * Support for both desktop and mobile phones.
 * Links to other sites by author (tumblr, Twitter, ...).
 * Tags.
-* Donate (Paypal)
+* Donate button.
+    * Paypal.
+    * Patreon.
+    * Freelance license.
 
 ### Won't have
 
