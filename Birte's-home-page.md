@@ -54,6 +54,7 @@ http://www.scurrycomic.com/scurry-comic/2017/3/20/scurry-page-104
 
 * User registration.
 * Possible for readers to rate pictures and projects.
+* Store.
 
 ## Risks
 
@@ -66,5 +67,5 @@ http://www.scurrycomic.com/scurry-comic/2017/3/20/scurry-page-104
 
 * Java.
 * MySQL.
-* Framework: TODO.
+* CMS: TODO.
 * Olle's server (http://31.24.227.106/).
