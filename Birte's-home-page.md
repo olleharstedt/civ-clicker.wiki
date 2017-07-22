@@ -28,7 +28,7 @@ A home page for Birte where she can publish her web comics.
 ### Should have
 
 * Friendly URL.
-* Nice style.
+* Nice style (background, colours, etc)
 * Mobile friendly.
 
 ### Could have
