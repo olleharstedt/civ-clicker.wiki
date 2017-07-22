@@ -15,9 +15,10 @@ A home page for Birte where she can publish her web comics.
 ### Must have
 
 * License information
-* Possible to upload new pictures
+* Possible for artist to upload new pictures
 * Possible for readers to read comics
 * Possible for readers to leave comments
+* Possible for readers to rate pictures and projects
 
 ### Should have
 
