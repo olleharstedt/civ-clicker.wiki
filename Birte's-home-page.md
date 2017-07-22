@@ -6,6 +6,8 @@ A home page for Birte where she can publish her web comics.
 * Web admin (Olle)
 * Pictures
 * Projects
+* Chapters
+* Tags
 * Text
 * Readers
 * Comments
