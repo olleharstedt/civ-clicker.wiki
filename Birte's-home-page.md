@@ -17,12 +17,18 @@ A home page for Birte where she can publish her web comics.
 * License information
 * Possible to upload new pictures
 * Possible for readers to read comics
+* Possible for readers to leave comments
 
 **Should have**
 
 **Could have**
 
+* E-mail list to let readers get information about updates
+* Single-page application
+
 **Won't have**
+
+* User registration
 
 ## Risks
 
