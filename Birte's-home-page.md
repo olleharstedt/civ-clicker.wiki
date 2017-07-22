@@ -38,5 +38,7 @@ A home page for Birte where she can publish her web comics.
 
 ## Risks
 
-* Too hard to use for artist
-* Too hard to use for reader
+* Too hard to use for artist.
+* Too hard to use for reader.
+* Too slow to load.
+* Too long development time.
