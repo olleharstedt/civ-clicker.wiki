@@ -19,6 +19,9 @@ A home page for Birte where she can publish her web comics.
 
 http://www.scurrycomic.com/scurry-comic/2017/3/20/scurry-page-104
 
+http://www.allthatislost.com/chapter-one-page-38
+
+http://www.praguerace.com/comic/302
 ## Requirements
 
 ### Must have
