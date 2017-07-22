@@ -41,4 +41,4 @@ A home page for Birte where she can publish her web comics.
 * Too hard to use for artist.
 * Too hard to use for reader.
 * Too slow to load.
-* Too long development time.
+* Too long development time/too "thorough" process.
