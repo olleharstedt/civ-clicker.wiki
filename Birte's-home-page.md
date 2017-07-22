@@ -12,6 +12,7 @@ A home page for Birte where she can publish her web comics.
 * Readers
 * Comments
 * Google Analytics and visitor statistics
+* CMS (Content management system)
 
 ## Examples
 
