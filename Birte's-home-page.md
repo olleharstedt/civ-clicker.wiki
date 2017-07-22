@@ -22,11 +22,13 @@ A home page for Birte where she can publish her web comics.
 * Possible for readers to read comics.
 * Possible for readers to leave comments.
 * Projects and chapters.
+* Support for desktop reading.
 
 ### Should have
 
 * Friendly URL.
 * Nice style.
+* Mobile friendly.
 
 ### Could have
 
