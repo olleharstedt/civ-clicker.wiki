@@ -50,6 +50,7 @@ A home page for Birte where she can publish her web comics.
 
 ## Implementation
 
-* Java
-* Framework: TODO
-* Olle's server.
+* Java.
+* MySQL.
+* Framework: TODO.
+* Olle's server (http://31.24.227.106/).
