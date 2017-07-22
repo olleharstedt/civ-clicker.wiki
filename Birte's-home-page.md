@@ -30,6 +30,7 @@ A home page for Birte where she can publish her web comics.
 * E-mail list to let readers get information about updates.
 * Single-page application, for more fluent reader experience.
 * Support for both desktop and mobile phones.
+* Links to other sites by author (tumblr, Twitter, ...).
 
 ### Won't have
 
