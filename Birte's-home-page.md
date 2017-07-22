@@ -21,6 +21,7 @@ A home page for Birte where she can publish her web comics.
 * Possible for artist to upload new pictures.
 * Possible for readers to read comics.
 * Possible for readers to leave comments.
+* Projects and chapters.
 
 ### Should have
 
@@ -33,6 +34,7 @@ A home page for Birte where she can publish her web comics.
 * Single-page application, for more fluent reader experience.
 * Support for both desktop and mobile phones.
 * Links to other sites by author (tumblr, Twitter, ...).
+* Tags.
 
 ### Won't have
 
