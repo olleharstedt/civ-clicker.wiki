@@ -14,20 +14,23 @@ A home page for Birte where she can publish her web comics.
 
 ### Must have
 
-* License information
-* Possible for artist to upload new pictures
-* Possible for readers to read comics
-* Possible for readers to leave comments
-* Possible for readers to rate pictures and projects
+* License information.
+* Artist information ("About me").
+* Possible for artist to upload new pictures.
+* Possible for readers to read comics.
+* Possible for readers to leave comments.
+* Possible for readers to rate pictures and projects.
 
 ### Should have
 
-* Friendly URL
+* Friendly URL.
+* Nice style.
 
 ### Could have
 
-* E-mail list to let readers get information about updates
-* Single-page application
+* E-mail list to let readers get information about updates.
+* Single-page application, for more fluent reader experience.
+* Support for both desktop and mobile phones.
 
 ### Won't have
 
