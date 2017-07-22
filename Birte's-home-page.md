@@ -20,7 +20,7 @@ A home page for Birte where she can publish her web comics.
 * License information.
 * Artist information ("About me").
 * Possible for artist to upload new pictures.
-** Each picture can have text and date.
+    * Each picture can have text and date.
 * Possible for readers to read comics.
 * Possible for readers to leave comments.
 * Projects and chapters.
