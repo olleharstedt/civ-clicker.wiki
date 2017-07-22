@@ -13,6 +13,10 @@ A home page for Birte where she can publish her web comics.
 * Comments
 * Google Analytics and visitor statistics
 
+## Examples
+
+http://www.scurrycomic.com/scurry-comic/2017/3/20/scurry-page-104
+
 ## Requirements
 
 ### Must have
