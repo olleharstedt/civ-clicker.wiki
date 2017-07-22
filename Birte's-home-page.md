@@ -2,13 +2,13 @@ A home page for Birte where she can publish her web comics.
 
 ## Domain elements
 
-* Author/artist
+* Author/artist (Birte)
+* Web admin (Olle)
 * Pictures
 * Projects
 * Text
 * Readers
 * Comments
-* Rating (stars, likes)
 
 ## Requirements
 
@@ -19,7 +19,6 @@ A home page for Birte where she can publish her web comics.
 * Possible for artist to upload new pictures.
 * Possible for readers to read comics.
 * Possible for readers to leave comments.
-* Possible for readers to rate pictures and projects.
 
 ### Should have
 
@@ -34,7 +33,8 @@ A home page for Birte where she can publish her web comics.
 
 ### Won't have
 
-* User registration
+* User registration.
+* Possible for readers to rate pictures and projects.
 
 ## Risks
 
