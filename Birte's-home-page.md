@@ -11,6 +11,7 @@ A home page for Birte where she can publish her web comics.
 * Text
 * Readers
 * Comments
+* Google Analytics and visitor statistics
 
 ## Requirements
 
