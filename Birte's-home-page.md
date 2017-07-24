@@ -15,7 +15,7 @@ A home page for Birte where she can publish her web comics.
 * CMS (Content management system)
 * Advertisement
 
-![Domain diagram](http://imgur.com/XBasLF6)
+![Domain diagram](http://i.imgur.com/XBasLF6.png)
 
 ## Examples
 
