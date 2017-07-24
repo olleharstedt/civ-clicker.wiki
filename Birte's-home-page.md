@@ -15,6 +15,8 @@ A home page for Birte where she can publish her web comics.
 * CMS (Content management system)
 * Advertisement
 
+![Domain diagram](http://imgur.com/XBasLF6)
+
 ## Examples
 
 http://www.scurrycomic.com/scurry-comic/2017/3/20/scurry-page-104
