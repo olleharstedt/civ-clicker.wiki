@@ -78,4 +78,4 @@ http://www.praguerace.com/comic/302
     * Wordpress.
     * Spring (own coding).
 * Olle's server (http://31.24.227.106/).
-    * Only 500 MB of RAM!
+    * Only 500 MB of RAM.
