@@ -74,6 +74,8 @@ http://www.praguerace.com/comic/302
 * Java.
 * MySQL.
 * CMS.
-    * Alfresco? Needs 2 GB of RAM.
+    * ~~Alfresco.~~
+    * Wordpress.
+    * Spring (own coding).
 * Olle's server (http://31.24.227.106/).
     * Only 500 MB of RAM!
