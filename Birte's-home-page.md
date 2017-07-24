@@ -75,3 +75,4 @@ http://www.praguerace.com/comic/302
 * MySQL.
 * CMS: TODO.
 * Olle's server (http://31.24.227.106/).
+    * Only 500 MB of RAM!
