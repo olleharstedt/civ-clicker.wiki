@@ -1,3 +1,4 @@
+__NOTOC__
 Population is the amount of citizens in your civilization.
 ==Civilization Size==
 {| class="wikitable"
