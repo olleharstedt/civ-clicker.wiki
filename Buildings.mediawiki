@@ -1,5 +1,116 @@
 __NOTOC__
 Buildings are the keystone of CivClicker. They allow the player to give citizens special jobs, boost farmers, store more resources, or have more citizens.
 ==Types==
+{|class="wikitable"
+!colspan=3 |Initial Buildings
+|-
+!Building
+!Cost
+!Effect
+|-
+|Tent
+|2 wood, 2 skins
+| +1 max population
+|-
+|Wooden Hut
+|20 wood, 1 skin
+| +3 max pop
+|-
+|Barn
+|100 wood
+|Store 200 food
+|-
+|Wood Stockpile
+|100 wood
+|Store 200 wood
+|-
+|Stone Stockpile
+|100 wood
+|Store 200 stone
+|-
+|Graveyard
+|100 wood, 200 stone, 50 herbs
+|Contains 100 graves
+|-
+!colspan=3 |
+|-
+!colspan=3 |Masonry
+|-
+!Building
+!Cost
+!Effect
+|-
+|Cottage
+|10 wood, 30 stone
+| +6 max pop
+|-
+|Tannery
+|30 wood, 70 stone,  2 skins
+|Allows one tanner
+|-
+|Smithy
+|30 wood, 70 stone, 2 ore
+|Allows one blacksmith
+|-
+|Apothecary
+|30 wood, 70 stone, 2 herbs
+|Allows one healer
+|-
+|Temple
+|30 wood, 120 stone, 10 herbs
+|Allows one cleric
+|-
+|Barracks
+|20 food, 60 wood, 120 stone, 10 metal]
+|Allows 10 soldiers
+|-
+!colspan=3 |
+|-
+!colspan=3 |Horseback Riding
+|-
+!Building
+!Cost
+!Effect
+|-
+|Stable
+|60 food, 60 wood, 120 stone, 10 leather
+|Allows 10 cavalry
+|-
+!Building
+!Cost
+!Effect
+|-
+|Mill
+|100* wood, 100* stone
+|Improves farmers
+|-
+!colspan=3 |
+|-
+!colspan=3 |After Construction
+|-
+!Building
+!Cost
+!Effect
+|-
+|House
+|30 wood, 70 stone
+| +10 max pop
+|-
+!colspan=3 |
+|-
+!colspan=3 | After Architecture
+|-
+!Building
+!Cost
+!Effect
+|-
+|Mansion
+|200 wood, 200 stone, 20 leather
+| +50 max pop
+|-
+|Fortification
+|100* stone
+|Helps protect against attack
+|}
 ==Tips==
 ==Trivia==
