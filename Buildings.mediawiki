@@ -96,7 +96,7 @@ Buildings are the keystone of CivClicker. They allow the player to give citizens
 | Tier 1 + Horseback Riding
 |-
 |Mill
-|100* wood, 100* stone
+|100** wood, 100** stone
 |Improves farmers
 | Tier 1 + The Wheel
 |-
@@ -107,7 +107,7 @@ Buildings are the keystone of CivClicker. They allow the player to give citizens
 |-
 |House
 |30 wood, 70 stone
-| +10 max population
+| +10* max population
 | Tier 2
 |-
 !Building
@@ -121,9 +121,12 @@ Buildings are the keystone of CivClicker. They allow the player to give citizens
 | Tier 3
 |-
 |Fortification
-|100* stone
+|100** stone
 |Helps protect against attack
 | Tier 3
 |}
 ==Tips==
 ==Trivia==
+==Notes==
+<nowiki>*</nowiki> - Houses can add additional population through upgrades, up to +14.
+<nowiki>**</nowiki> - The resource cost for Mills and Fortifications goes up as more are built.
