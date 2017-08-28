@@ -38,10 +38,6 @@ Buildings are the keystone of CivClicker. They allow the player to give citizens
 |Contains 100 graves
 | Tier 0
 |-
-!colspan=3 |
-|-
-!colspan=3 |Masonry
-|-
 !Building
 !Cost
 !Effect
@@ -87,10 +83,6 @@ Buildings are the keystone of CivClicker. They allow the player to give citizens
 |Improves farmers
 | Tier 1 + The Wheel
 |-
-!colspan=3 |
-|-
-!colspan=3 |After Construction
-|-
 !Building
 !Cost
 !Effect
@@ -100,10 +92,6 @@ Buildings are the keystone of CivClicker. They allow the player to give citizens
 |30 wood, 70 stone
 | +10 max pop
 | Tier 2
-|-
-!colspan=3 |
-|-
-!colspan=3 | After Architecture
 |-
 !Building
 !Cost
