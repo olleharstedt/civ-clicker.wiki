@@ -43,5 +43,4 @@ Population is the amount of citizens in your civilization.
 | 500,000
 |}
 ==Tips==
-==Bugs==
 ==Trivia==
