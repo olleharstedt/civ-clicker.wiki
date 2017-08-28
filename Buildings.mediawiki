@@ -20,7 +20,7 @@ Buildings are the keystone of CivClicker. They allow the player to give citizens
 |-
 |Barn
 |100 wood
-|Store 200 food
+|Store 200 food*
 | Tier 0
 |-
 |Wood Stockpile
@@ -90,7 +90,7 @@ Buildings are the keystone of CivClicker. They allow the player to give citizens
 |-
 |House
 |30 wood, 70 stone
-| +10 max pop
+| +10 max population
 | Tier 2
 |-
 !Building
@@ -100,7 +100,7 @@ Buildings are the keystone of CivClicker. They allow the player to give citizens
 |-
 |Mansion
 |200 wood, 200 stone, 20 leather
-| +50 max pop
+| +50 max population
 | Tier 3
 |-
 |Fortification
