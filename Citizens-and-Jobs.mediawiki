@@ -1,0 +1,17 @@
+__NOTOC__
+Citizens are the people of your civilization and the main resource producing method.
+== Jobs ==
+=== Default ===
+These are the 3 jobs you can always add citizens to.
+* Farmers
+** Make [[Resources|Food]], at <code>1.2 per second</code>,
+** That is actually <code>.2 per second</code> because farmers eat food,
+** Which means that at the start you need 5 farmers per other worker,
+** Can be upgraded to make more food
+** Collect Skins after [[Upgrade|Gathering]]
+* Woodcutters
+** Make Wood, at <code>.5 per second</code>
+** Collect Herbs after Harvesting
+* Miners
+** Make Stone, at <code>.2 per second</code>
+** Collect Ore after Prospecting
