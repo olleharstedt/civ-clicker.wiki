@@ -1,4 +1,6 @@
 - Figure out how to *actually* make everything.
+- Many jobs will get retired, need new jobs...
+
 - Resources:
     - Silicate > raw material
         - Silicon > refined silicate
@@ -7,6 +9,8 @@
     - Crude Oil > well...
         - Fuel > fuel
     - Pollution > nonono
+- Jobs:
+    - ???
 - Buildings:
     - Processing Plant > refines resources
     - Solar Panel > d'oh
