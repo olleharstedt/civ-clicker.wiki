@@ -18,7 +18,7 @@
     - It's Not Rocket Science > unlock rockets
     - Ultimate Gears > better Processing Plants
     - Energy-y-y > unlock Energy
-    - Solarium > unlock SOlar Panels
+    - Solarium > unlock Solar Panels
 - Achievements:
     - What's This? > get a mystery metal from a special trader
     - A Cave of Pulled Pork > make a Fuel Burning Plant
