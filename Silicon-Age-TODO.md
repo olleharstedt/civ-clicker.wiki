@@ -1,10 +1,12 @@
 - Figure out how to *actually* make everything.
 - Resources:
     - Silicate > raw material
-    - Silicon > refined silicate
+        - Silicon > refined silicate
     - Energy > d'oh
+    - Coal > umm
     - Crude Oil > well...
         - Fuel > fuel
+    - Pollution > nonono
 - Buildings:
     - Processing Plant > refines resources
     - Solar Panel > d'oh
@@ -16,5 +18,11 @@
     - It's Not Rocket Science > unlock rockets
     - Ultimate Gears > better Processing Plants
     - Energy-y-y > unlock Energy
+    - Solarium > unlock SOlar Panels
+- Achievements:
+    - What's This? > get a mystery metal from a special trader
+    - A Cave of Pulled Pork > make a Fuel Burning Plant
+    - Go Green! > make a Solar Panel
+    - Add More Struts > make a Rocket
 
 Thanks for reading ;)
